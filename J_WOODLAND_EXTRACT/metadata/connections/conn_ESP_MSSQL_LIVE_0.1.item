@@ -10,14 +10,12 @@
     <taggedValue xmi:id="_jVCXtLJrEfGK4L9xu6jIzg" tag="Author" value=""/>
     <taggedValue xmi:id="_jVCXtbJrEfGK4L9xu6jIzg" tag="otherParameter"/>
     <taggedValue xmi:id="_LchjELJuEfGK4L9xu6jIzg" tag="DB ProductName" value="Microsoft SQL Server"/>
-    <taggedValue xmi:id="_LchjEbJuEfGK4L9xu6jIzg" tag="DB ProductVersion" value="15.00.4480"/>
+    <taggedValue xmi:id="_LchjEbJuEfGK4L9xu6jIzg" tag="DB ProductVersion" value="15.00.4500"/>
     <taggedValue xmi:id="_LchjErJuEfGK4L9xu6jIzg" tag="DB IdentifierQuoteString" value="&quot;"/>
     <parameters xmi:id="_jUch0bJrEfGK4L9xu6jIzg" key="CONN_PARA_KEY_USERNAME" value="sa"/>
     <parameters xmi:id="_smQrcLJrEfGK4L9xu6jIzg" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
   </TalendMetadata:DatabaseConnection>
   <orgomg.cwm.resource.relational:Catalog xmi:id="_LdBSULJuEfGK4L9xu6jIzg" name="RTH01_KiwiESP_Live" dataManager="_jUb6wLJrEfGK4L9xu6jIzg">
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSUbJuEfGK4L9xu6jIzg" name="cdc"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSUrJuEfGK4L9xu6jIzg" name="Query"/>
     <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSU7JuEfGK4L9xu6jIzg" name="dbo">
       <ownedElement xsi:type="relational:TdTable" xmi:id="_WZm7sLJuEfGK4L9xu6jIzg" name="esporder" id="_WZY5QLJuEfGK4L9xu6jIzg" label="esporder" tableType="TABLE">
         <feature xsi:type="relational:TdColumn" xmi:id="_WZm7sbJuEfGK4L9xu6jIzg" name="ID" label="ID" length="10" sourceType="INT IDENTITY" talendType="id_Integer" key="true" nullable="false">
@@ -5762,17 +5760,19 @@
         </feature>
       </ownedElement>
     </ownedElement>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSVLJuEfGK4L9xu6jIzg" name="guest"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSVbJuEfGK4L9xu6jIzg" name="INFORMATION_SCHEMA"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSVrJuEfGK4L9xu6jIzg" name="sys"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSV7JuEfGK4L9xu6jIzg" name="db_owner"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSWLJuEfGK4L9xu6jIzg" name="db_accessadmin"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSWbJuEfGK4L9xu6jIzg" name="db_securityadmin"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSWrJuEfGK4L9xu6jIzg" name="db_ddladmin"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSW7JuEfGK4L9xu6jIzg" name="db_backupoperator"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSXLJuEfGK4L9xu6jIzg" name="db_datareader"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSXbJuEfGK4L9xu6jIzg" name="db_datawriter"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSXrJuEfGK4L9xu6jIzg" name="db_denydatareader"/>
-    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_LdBSX7JuEfGK4L9xu6jIzg" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WUN3AEfGZvteowYJ7KA" name="cdc"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WUd3AEfGZvteowYJ7KA" name="Query"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WUt3AEfGZvteowYJ7KA" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WU93AEfGZvteowYJ7KA" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WVN3AEfGZvteowYJ7KA" name="sys"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WVd3AEfGZvteowYJ7KA" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WVt3AEfGZvteowYJ7KA" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WV93AEfGZvteowYJ7KA" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WWN3AEfGZvteowYJ7KA" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WWd3AEfGZvteowYJ7KA" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WWt3AEfGZvteowYJ7KA" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WW93AEfGZvteowYJ7KA" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WXN3AEfGZvteowYJ7KA" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_OV2WXd3AEfGZvteowYJ7KA" name="db_denydatawriter"/>
   </orgomg.cwm.resource.relational:Catalog>
 </xmi:XMI>
